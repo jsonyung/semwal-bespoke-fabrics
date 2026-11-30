@@ -612,7 +612,8 @@
       "formal",
       "light"
     ],
-    "source": "auto"
+    "source": "auto",
+    "meters": 1.9
   },
   "I-66": {
     "colors": [
