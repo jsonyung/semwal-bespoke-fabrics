@@ -1048,36 +1048,6 @@
     ]
   },
   {
-    "code": "I-88",
-    "type": "Fabric",
-    "image": "images/I-88.jpg",
-    "thumb": "thumbs/I-88.jpg",
-    "filename": "I-88.jpg",
-    "colors": [
-      "navy",
-      "black"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "tags": [
-      "navy",
-      "black",
-      "checks",
-      "shirt",
-      "formal",
-      "dark"
-    ]
-  },
-  {
     "code": "I-96",
     "type": "Fabric",
     "image": "images/I-96.jpg",

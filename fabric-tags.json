@@ -915,32 +915,6 @@
     ],
     "source": "auto"
   },
-  "I-88": {
-    "colors": [
-      "navy",
-      "black"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "tags": [
-      "navy",
-      "black",
-      "checks",
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "source": "auto"
-  },
   "I-96": {
     "colors": [
       "red",
