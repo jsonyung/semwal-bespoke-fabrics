@@ -1579,31 +1579,6 @@
     ],
     "source": "auto"
   },
-  "I-212": {
-    "colors": [
-      "grey"
-    ],
-    "patterns": [
-      "solid"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "grey",
-      "solid",
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "source": "auto",
-    "meters": 4.0
-  },
   "I-215": {
     "colors": [
       "red",

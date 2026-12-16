@@ -693,6 +693,27 @@
     ]
   },
   {
+    "code": "I-212",
+    "type": "Fabric",
+    "image": "archive/out-of-stock/I-212.jpg",
+    "thumb": "thumbs/archive/I-212.jpg",
+    "filename": "I-212.jpg",
+    "status": "out-of-stock",
+    "colors": [],
+    "patterns": [],
+    "uses": [
+      "shirt"
+    ],
+    "styles": [
+      "shirt",
+      "formal"
+    ],
+    "tags": [
+      "shirt",
+      "formal"
+    ]
+  },
+  {
     "code": "I-214",
     "type": "Fabric",
     "image": "archive/out-of-stock/I-214.jpg",
