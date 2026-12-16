@@ -1899,36 +1899,6 @@
     ]
   },
   {
-    "code": "I-224",
-    "type": "Fabric",
-    "image": "images/I-224.jpg",
-    "thumb": "thumbs/I-224.jpg",
-    "filename": "I-224.jpg",
-    "colors": [
-      "teal",
-      "grey"
-    ],
-    "patterns": [
-      "solid"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "teal",
-      "grey",
-      "solid",
-      "shirt",
-      "formal",
-      "light"
-    ]
-  },
-  {
     "code": "I-227",
     "type": "Fabric",
     "image": "images/I-227.jpg",
