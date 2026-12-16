@@ -5202,32 +5202,6 @@
     ],
     "source": "auto"
   },
-  "I-466": {
-    "colors": [
-      "grey",
-      "blue"
-    ],
-    "patterns": [
-      "texture"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "casual",
-      "light"
-    ],
-    "tags": [
-      "grey",
-      "blue",
-      "texture",
-      "shirt",
-      "casual",
-      "light"
-    ],
-    "source": "auto"
-  },
   "I-467": {
     "colors": [
       "white",

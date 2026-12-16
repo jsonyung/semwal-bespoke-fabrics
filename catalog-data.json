@@ -5979,36 +5979,6 @@
     ]
   },
   {
-    "code": "I-466",
-    "type": "Fabric",
-    "image": "images/I-466.jpg",
-    "thumb": "thumbs/I-466.jpg",
-    "filename": "I-466.jpg",
-    "colors": [
-      "grey",
-      "blue"
-    ],
-    "patterns": [
-      "texture"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "casual",
-      "light"
-    ],
-    "tags": [
-      "grey",
-      "blue",
-      "texture",
-      "shirt",
-      "casual",
-      "light"
-    ]
-  },
-  {
     "code": "I-467",
     "type": "Fabric",
     "image": "images/I-467.jpg",

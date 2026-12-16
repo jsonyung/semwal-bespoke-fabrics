@@ -2121,6 +2121,27 @@
     ]
   },
   {
+    "code": "I-466",
+    "type": "Fabric",
+    "image": "archive/out-of-stock/I-466.jpg",
+    "thumb": "thumbs/archive/I-466.jpg",
+    "filename": "I-466.jpg",
+    "status": "out-of-stock",
+    "colors": [],
+    "patterns": [],
+    "uses": [
+      "shirt"
+    ],
+    "styles": [
+      "shirt",
+      "formal"
+    ],
+    "tags": [
+      "shirt",
+      "formal"
+    ]
+  },
+  {
     "code": "PI-502",
     "type": "Premium / PI",
     "image": "archive/out-of-stock/PI-502.jpg",
