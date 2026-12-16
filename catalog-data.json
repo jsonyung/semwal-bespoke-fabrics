@@ -3027,34 +3027,6 @@
     ]
   },
   {
-    "code": "I-360",
-    "type": "Fabric",
-    "image": "images/I-360.jpg",
-    "thumb": "thumbs/I-360.jpg",
-    "filename": "I-360.jpg",
-    "colors": [
-      "grey"
-    ],
-    "patterns": [
-      "solid"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "grey",
-      "solid",
-      "shirt",
-      "formal",
-      "light"
-    ]
-  },
-  {
     "code": "I-361",
     "type": "Fabric",
     "image": "images/I-361.jpg",
