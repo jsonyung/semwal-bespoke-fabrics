@@ -1784,37 +1784,6 @@
     "meters": 4.0
   },
   {
-    "code": "I-203",
-    "type": "Fabric",
-    "image": "images/I-203.jpg",
-    "thumb": "thumbs/I-203.jpg",
-    "filename": "I-203.jpg",
-    "colors": [
-      "grey",
-      "blue"
-    ],
-    "patterns": [
-      "stripes"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "grey",
-      "blue",
-      "stripes",
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "meters": 4.0
-  },
-  {
     "code": "I-211",
     "type": "Fabric",
     "image": "images/I-211.jpg",

@@ -1,6 +1,6 @@
 # Semwal Bespoke Fabrics Catalog
 
-Total fabrics: **214**
+Total fabrics: **213**
 
 Use `Cmd+F` / `Ctrl+F` to search a fabric code like `I-440` or `PI-531`.
 
@@ -63,7 +63,6 @@ Use `Cmd+F` / `Ctrl+F` to search a fabric code like `I-440` or `PI-531`.
 | `I-186` | Fabric | Grey, Charcoal, Checks, Shirt, Formal, Light | [![I-186](thumbs/I-186.jpg)](images/I-186.jpg) | [I-186.jpg](images/I-186.jpg) |
 | `I-194` | Fabric | Grey, Solid, Shirt, Formal, Light | [![I-194](thumbs/I-194.jpg)](images/I-194.jpg) | [I-194.jpg](images/I-194.jpg) |
 | `I-196` | Fabric | Grey, Solid, Shirt, Formal, Light | [![I-196](thumbs/I-196.jpg)](images/I-196.jpg) | [I-196.jpg](images/I-196.jpg) |
-| `I-203` | Fabric | Grey, Blue, Stripes, Shirt, Formal, Light | [![I-203](thumbs/I-203.jpg)](images/I-203.jpg) | [I-203.jpg](images/I-203.jpg) |
 | `I-211` | Fabric | Grey, Solid, Shirt, Formal, Light | [![I-211](thumbs/I-211.jpg)](images/I-211.jpg) | [I-211.jpg](images/I-211.jpg) |
 | `I-212` | Fabric | Grey, Solid, Shirt, Formal, Light | [![I-212](thumbs/I-212.jpg)](images/I-212.jpg) | [I-212.jpg](images/I-212.jpg) |
 | `I-215` | Fabric | Red, Grey, Solid, Shirt, Formal, Light | [![I-215](thumbs/I-215.jpg)](images/I-215.jpg) | [I-215.jpg](images/I-215.jpg) |
