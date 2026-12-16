@@ -1,6 +1,6 @@
 # Semwal Bespoke Fabrics Catalog
 
-Total fabrics: **209**
+Total fabrics: **208**
 
 Use `Cmd+F` / `Ctrl+F` to search a fabric code like `I-440` or `PI-531`.
 
@@ -89,7 +89,6 @@ Use `Cmd+F` / `Ctrl+F` to search a fabric code like `I-440` or `PI-531`.
 | `I-315` | Fabric | Grey, Charcoal, Solid, Shirt, Formal, Light | [![I-315](thumbs/I-315.jpg)](images/I-315.jpg) | [I-315.jpg](images/I-315.jpg) |
 | `I-316` | Fabric | Grey, Green, Charcoal, Solid, Shirt, Formal, Light | [![I-316](thumbs/I-316.jpg)](images/I-316.jpg) | [I-316.jpg](images/I-316.jpg) |
 | `I-317` | Fabric | Grey, Charcoal, Solid, Shirt, Formal, Light | [![I-317](thumbs/I-317.jpg)](images/I-317.jpg) | [I-317.jpg](images/I-317.jpg) |
-| `I-318` | Fabric | Grey, Charcoal, Solid, Shirt, Formal, Light | [![I-318](thumbs/I-318.jpg)](images/I-318.jpg) | [I-318.jpg](images/I-318.jpg) |
 | `I-320` | Fabric | Grey, Charcoal, Solid, Shirt, Formal, Light | [![I-320](thumbs/I-320.jpg)](images/I-320.jpg) | [I-320.jpg](images/I-320.jpg) |
 | `I-321` | Fabric | Grey, Charcoal, Solid, Shirt, Formal, Light | [![I-321](thumbs/I-321.jpg)](images/I-321.jpg) | [I-321.jpg](images/I-321.jpg) |
 | `I-322` | Fabric | Grey, Charcoal, Cream, Stripes, Shirt, Formal, Light | [![I-322](thumbs/I-322.jpg)](images/I-322.jpg) | [I-322.jpg](images/I-322.jpg) |

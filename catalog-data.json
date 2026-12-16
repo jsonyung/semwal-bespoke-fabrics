@@ -2597,38 +2597,6 @@
     ]
   },
   {
-    "code": "I-318",
-    "type": "Fabric",
-    "image": "images/I-318.jpg",
-    "thumb": "thumbs/I-318.jpg",
-    "filename": "I-318.jpg",
-    "colors": [
-      "grey",
-      "charcoal"
-    ],
-    "patterns": [
-      "solid"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light",
-      "dark"
-    ],
-    "tags": [
-      "grey",
-      "charcoal",
-      "solid",
-      "shirt",
-      "formal",
-      "light",
-      "dark"
-    ]
-  },
-  {
     "code": "I-320",
     "type": "Fabric",
     "image": "images/I-320.jpg",

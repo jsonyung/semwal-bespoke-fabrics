@@ -1659,6 +1659,27 @@
     ]
   },
   {
+    "code": "I-318",
+    "type": "Fabric",
+    "image": "archive/out-of-stock/I-318.jpg",
+    "thumb": "thumbs/archive/I-318.jpg",
+    "filename": "I-318.jpg",
+    "status": "out-of-stock",
+    "colors": [],
+    "patterns": [],
+    "uses": [
+      "shirt"
+    ],
+    "styles": [
+      "shirt",
+      "formal"
+    ],
+    "tags": [
+      "shirt",
+      "formal"
+    ]
+  },
+  {
     "code": "I-323",
     "type": "Fabric",
     "image": "archive/out-of-stock/I-323.jpg",
