@@ -2152,39 +2152,6 @@
     ]
   },
   {
-    "code": "I-254",
-    "type": "Fabric",
-    "image": "images/I-254.jpg",
-    "thumb": "thumbs/I-254.jpg",
-    "filename": "I-254.jpg",
-    "colors": [
-      "grey",
-      "charcoal"
-    ],
-    "patterns": [
-      "solid"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light",
-      "dark"
-    ],
-    "tags": [
-      "grey",
-      "charcoal",
-      "solid",
-      "shirt",
-      "formal",
-      "light",
-      "dark"
-    ],
-    "meters": 4.0
-  },
-  {
     "code": "I-265",
     "type": "Fabric",
     "image": "images/I-265.jpg",

@@ -966,6 +966,27 @@
     ]
   },
   {
+    "code": "I-254",
+    "type": "Fabric",
+    "image": "archive/out-of-stock/I-254.jpg",
+    "thumb": "thumbs/archive/I-254.jpg",
+    "filename": "I-254.jpg",
+    "status": "out-of-stock",
+    "colors": [],
+    "patterns": [],
+    "uses": [
+      "shirt"
+    ],
+    "styles": [
+      "shirt",
+      "formal"
+    ],
+    "tags": [
+      "shirt",
+      "formal"
+    ]
+  },
+  {
     "code": "I-255",
     "type": "Fabric",
     "image": "archive/out-of-stock/I-255.jpg",
