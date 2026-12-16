@@ -1555,32 +1555,6 @@
     "source": "auto",
     "meters": 4.0
   },
-  "I-198": {
-    "colors": [
-      "blue",
-      "grey"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "blue",
-      "grey",
-      "checks",
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "source": "auto"
-  },
   "I-203": {
     "colors": [
       "grey",

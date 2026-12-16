@@ -1784,36 +1784,6 @@
     "meters": 4.0
   },
   {
-    "code": "I-198",
-    "type": "Fabric",
-    "image": "images/I-198.jpg",
-    "thumb": "thumbs/I-198.jpg",
-    "filename": "I-198.jpg",
-    "colors": [
-      "blue",
-      "grey"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "blue",
-      "grey",
-      "checks",
-      "shirt",
-      "formal",
-      "light"
-    ]
-  },
-  {
     "code": "I-203",
     "type": "Fabric",
     "image": "images/I-203.jpg",
