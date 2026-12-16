@@ -1633,39 +1633,6 @@
     ]
   },
   {
-    "code": "I-183",
-    "type": "Fabric",
-    "image": "images/I-183.jpg",
-    "thumb": "thumbs/I-183.jpg",
-    "filename": "I-183.jpg",
-    "colors": [
-      "navy",
-      "black",
-      "blue"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "tags": [
-      "navy",
-      "black",
-      "blue",
-      "checks",
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "meters": 4.0
-  },
-  {
     "code": "I-184",
     "type": "Fabric",
     "image": "images/I-184.jpg",

@@ -588,6 +588,27 @@
     ]
   },
   {
+    "code": "I-183",
+    "type": "Fabric",
+    "image": "archive/out-of-stock/I-183.jpg",
+    "thumb": "thumbs/archive/I-183.jpg",
+    "filename": "I-183.jpg",
+    "status": "out-of-stock",
+    "colors": [],
+    "patterns": [],
+    "uses": [
+      "shirt"
+    ],
+    "styles": [
+      "shirt",
+      "formal"
+    ],
+    "tags": [
+      "shirt",
+      "formal"
+    ]
+  },
+  {
     "code": "I-207",
     "type": "Fabric",
     "image": "archive/out-of-stock/I-207.jpg",

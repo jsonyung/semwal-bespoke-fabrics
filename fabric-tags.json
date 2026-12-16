@@ -1424,35 +1424,6 @@
     ],
     "source": "auto"
   },
-  "I-183": {
-    "colors": [
-      "navy",
-      "black",
-      "blue"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "tags": [
-      "navy",
-      "black",
-      "blue",
-      "checks",
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "source": "auto",
-    "meters": 4.0
-  },
   "I-184": {
     "colors": [
       "grey",
