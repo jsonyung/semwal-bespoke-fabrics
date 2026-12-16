@@ -673,37 +673,6 @@
     ]
   },
   {
-    "code": "I-65",
-    "type": "Fabric",
-    "image": "images/I-65.jpg",
-    "thumb": "thumbs/I-65.jpg",
-    "filename": "I-65.jpg",
-    "colors": [
-      "blue",
-      "grey"
-    ],
-    "patterns": [
-      "stripes"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "blue",
-      "grey",
-      "stripes",
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "meters": 1.9
-  },
-  {
     "code": "I-66",
     "type": "Fabric",
     "image": "images/I-66.jpg",
