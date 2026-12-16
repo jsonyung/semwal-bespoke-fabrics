@@ -5979,38 +5979,6 @@
     ]
   },
   {
-    "code": "I-467",
-    "type": "Fabric",
-    "image": "images/I-467.jpg",
-    "thumb": "thumbs/I-467.jpg",
-    "filename": "I-467.jpg",
-    "colors": [
-      "white",
-      "blue",
-      "grey"
-    ],
-    "patterns": [
-      "solid"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "white",
-      "blue",
-      "grey",
-      "solid",
-      "shirt",
-      "formal",
-      "light"
-    ]
-  },
-  {
     "code": "I-468",
     "type": "Fabric",
     "image": "images/I-468.jpg",
