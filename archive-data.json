@@ -105,6 +105,27 @@
     ]
   },
   {
+    "code": "I-67",
+    "type": "Fabric",
+    "image": "archive/out-of-stock/I-67.jpg",
+    "thumb": "thumbs/archive/I-67.jpg",
+    "filename": "I-67.jpg",
+    "status": "out-of-stock",
+    "colors": [],
+    "patterns": [],
+    "uses": [
+      "shirt"
+    ],
+    "styles": [
+      "shirt",
+      "formal"
+    ],
+    "tags": [
+      "shirt",
+      "formal"
+    ]
+  },
+  {
     "code": "I-69",
     "type": "Fabric",
     "image": "archive/out-of-stock/I-69.jpg",
