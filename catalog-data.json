@@ -1049,39 +1049,6 @@
     ]
   },
   {
-    "code": "I-102",
-    "type": "Fabric",
-    "image": "images/I-102.jpg",
-    "thumb": "thumbs/I-102.jpg",
-    "filename": "I-102.jpg",
-    "colors": [
-      "brown",
-      "black",
-      "charcoal"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "tags": [
-      "brown",
-      "black",
-      "charcoal",
-      "checks",
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "meters": 4.0
-  },
-  {
     "code": "I-103",
     "type": "Fabric",
     "image": "images/I-103.jpg",

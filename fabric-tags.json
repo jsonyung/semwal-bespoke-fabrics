@@ -916,35 +916,6 @@
     ],
     "source": "auto"
   },
-  "I-102": {
-    "colors": [
-      "brown",
-      "black",
-      "charcoal"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "tags": [
-      "brown",
-      "black",
-      "charcoal",
-      "checks",
-      "shirt",
-      "formal",
-      "dark"
-    ],
-    "source": "auto",
-    "meters": 4.0
-  },
   "I-103": {
     "colors": [
       "black",

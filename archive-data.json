@@ -252,6 +252,27 @@
     ]
   },
   {
+    "code": "I-102",
+    "type": "Fabric",
+    "image": "archive/out-of-stock/I-102.jpg",
+    "thumb": "thumbs/archive/I-102.jpg",
+    "filename": "I-102.jpg",
+    "status": "out-of-stock",
+    "colors": [],
+    "patterns": [],
+    "uses": [
+      "shirt"
+    ],
+    "styles": [
+      "shirt",
+      "formal"
+    ],
+    "tags": [
+      "shirt",
+      "formal"
+    ]
+  },
+  {
     "code": "I-112",
     "type": "Fabric",
     "image": "archive/out-of-stock/I-112.jpg",
