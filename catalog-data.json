@@ -2887,35 +2887,6 @@
     ]
   },
   {
-    "code": "I-343",
-    "type": "Fabric",
-    "image": "images/I-343.jpg",
-    "thumb": "thumbs/I-343.jpg",
-    "filename": "I-343.jpg",
-    "colors": [
-      "grey"
-    ],
-    "patterns": [
-      "solid"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "grey",
-      "solid",
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "meters": 4.0
-  },
-  {
     "code": "I-346",
     "type": "Fabric",
     "image": "images/I-346.jpg",
