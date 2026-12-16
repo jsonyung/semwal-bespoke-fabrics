@@ -399,6 +399,27 @@
     ]
   },
   {
+    "code": "I-155",
+    "type": "Fabric",
+    "image": "archive/out-of-stock/I-155.jpg",
+    "thumb": "thumbs/archive/I-155.jpg",
+    "filename": "I-155.jpg",
+    "status": "out-of-stock",
+    "colors": [],
+    "patterns": [],
+    "uses": [
+      "shirt"
+    ],
+    "styles": [
+      "shirt",
+      "formal"
+    ],
+    "tags": [
+      "shirt",
+      "formal"
+    ]
+  },
+  {
     "code": "I-157",
     "type": "Fabric",
     "image": "archive/out-of-stock/I-157.jpg",

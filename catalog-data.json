@@ -1391,36 +1391,6 @@
     ]
   },
   {
-    "code": "I-155",
-    "type": "Fabric",
-    "image": "images/I-155.jpg",
-    "thumb": "thumbs/I-155.jpg",
-    "filename": "I-155.jpg",
-    "colors": [
-      "blue",
-      "grey"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "blue",
-      "grey",
-      "checks",
-      "shirt",
-      "formal",
-      "light"
-    ]
-  },
-  {
     "code": "I-156",
     "type": "Fabric",
     "image": "images/I-156.jpg",

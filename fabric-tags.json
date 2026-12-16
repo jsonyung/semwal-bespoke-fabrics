@@ -1214,32 +1214,6 @@
     ],
     "source": "auto"
   },
-  "I-155": {
-    "colors": [
-      "blue",
-      "grey"
-    ],
-    "patterns": [
-      "checks"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "blue",
-      "grey",
-      "checks",
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "source": "auto"
-  },
   "I-156": {
     "colors": [
       "grey",
