@@ -4579,35 +4579,6 @@
     ]
   },
   {
-    "code": "I-415",
-    "type": "Fabric",
-    "image": "images/I-415.jpg",
-    "thumb": "thumbs/I-415.jpg",
-    "filename": "I-415.jpg",
-    "colors": [
-      "grey"
-    ],
-    "patterns": [
-      "solid"
-    ],
-    "uses": [
-      "shirt"
-    ],
-    "styles": [
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "tags": [
-      "grey",
-      "solid",
-      "shirt",
-      "formal",
-      "light"
-    ],
-    "meters": 4.0
-  },
-  {
     "code": "I-416",
     "type": "Fabric",
     "image": "images/I-416.jpg",
